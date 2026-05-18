@@ -30,5 +30,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Inventory"
+rootProject.name = "A216553_PraavieenRajj_MrNelson_Lab5"
 include(":app")

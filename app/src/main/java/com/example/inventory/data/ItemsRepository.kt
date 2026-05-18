@@ -5,7 +5,7 @@
  * you may not use this file except in compliance with the License.
  * You may obtain a copy of the License at
  *
- * https://www.apache.org/licenses/LICENSE-2.0
+ *     https://www.apache.org/licenses/LICENSE-2.0
  *
  * Unless required by applicable law or agreed to in writing, software
  * distributed under the License is distributed on an "AS IS" BASIS,
@@ -28,7 +28,22 @@ interface ItemsRepository {
     fun getAllItemsStream(): Flow<List<Item>>
 
     /**
+     * Retrieve an item from the given data source that matches with the [id].
+     */
+    fun getItemStream(id: Int): Flow<Item?>
+
+    /**
      * Insert an item in the data source.
      */
     suspend fun insertItem(item: Item)
+
+    /**
+     * Delete an item from the data source.
+     */
+    suspend fun deleteItem(item: Item)
+
+    /**
+     * Update an item in the data source.
+     */
+    suspend fun updateItem(item: Item)
 }
